@@ -33,4 +33,4 @@ Open in Android Studio and run on API 24 or newer. No backend or keys are needed
 
 ## Status
 
-One of my first Android apps, built over four days in October and November 2019. The last commit notes the code was never tidied up, and it's kept as a record. Not maintained.
+An early Android app, built over four days in October and November 2019. The last commit notes the code was never tidied up, and it's kept as a record. Not maintained.
